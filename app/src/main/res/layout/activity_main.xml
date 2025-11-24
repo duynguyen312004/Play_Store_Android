@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"> <LinearLayout
+    android:id="@+id/header"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="16dp"
+    android:gravity="center_vertical"
+    android:background="#FFFFFF"> <ImageView
+    android:layout_width="32dp"
+    android:layout_height="32dp"
+    android:src="@drawable/ic_launcher_foreground"
+    android:background="@drawable/circle_background"
+    android:backgroundTint="#FF9800"/>
+
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:layout_weight="1"
+        android:layout_marginHorizontal="16dp"
+        android:background="#F5F5F5"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:text="Search apps &amp; games"
+        android:textColor="#757575"
+        android:textSize="16sp"/>
+
+    <ImageView
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:src="@drawable/ic_launcher_foreground"
+        android:background="@drawable/circle_background"
+        android:backgroundTint="#009688"/>
+</LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/tabs"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/header"
+        android:paddingBottom="16dp"
+        android:paddingStart="16dp"
+        android:background="#FFFFFF">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="For you"
+            android:textColor="@color/play_blue"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginEnd="24dp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Top charts"
+            android:textColor="#757575"
+            android:textSize="16sp"
+            android:layout_marginEnd="24dp"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="#FFFFFF"
+        android:elevation="8dp"
+        android:paddingVertical="8dp"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Games"
+            android:textSize="12sp"
+            android:textColor="#757575"
+            android:drawableTop="@drawable/ic_sports_esports"/> <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_width="64dp"
+            android:layout_height="32dp"
+            android:src="@drawable/ic_apps"
+            android:scaleType="centerInside"
+            android:background="@drawable/bg_nav_selected"
+            app:tint="@color/play_blue"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Apps"
+            android:textSize="12sp"
+            android:textColor="@color/play_blue"
+            android:textStyle="bold"/>
+    </LinearLayout>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Search"
+            android:textSize="12sp"
+            android:textColor="#757575"
+            android:drawableTop="@drawable/ic_search"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Books"
+            android:textSize="12sp"
+            android:textColor="#757575"
+            android:drawableTop="@drawable/ic_book"/>
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvMain"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/tabs"
+        android:layout_above="@id/bottomNav"
+        android:background="#FFFFFF"/>
+
+</RelativeLayout>
